@@ -1,4 +1,5 @@
-import Terminal from "#windows/Terminal.jsx";
+import Resume from "#windows/Resume.jsx";
 import Safari from "#windows/Safari.jsx";
+import Terminal from "#windows/Terminal.jsx";
 
-export { Terminal, Safari};
+export { Resume, Safari, Terminal };
